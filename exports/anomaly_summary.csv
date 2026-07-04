@@ -1,0 +1,10 @@
+ticker,total_rows,rule_spike_count,rule_stale_count,rule_duplicate_count,rule_any_count,ml_isoforest_count,ml_dbscan_count,ml_lof_count,ml_any_count,overlap_count,missing_days_count
+AAPL,1885,11,0,0,11,56,36,56,87,6,72
+EURUSD=X,1953,5,0,0,5,58,6,58,92,4,6
+GLD,1885,9,0,0,9,56,32,56,74,6,72
+JPM,1885,9,0,0,9,56,53,56,71,8,72
+MSFT,1885,10,0,0,10,56,43,56,71,6,72
+SPY,1885,10,0,0,10,56,48,56,80,5,72
+TSLA,1885,9,0,0,9,56,37,56,82,8,72
+USDINR=X,1953,15,0,0,15,58,25,58,79,11,6
+USO,1885,10,0,0,10,56,36,56,83,7,72

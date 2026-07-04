@@ -1,0 +1,21 @@
+# Virtual environment
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# SQLite database (regenerable via src/ingestion.py - excluded to keep repo lightweight)
+db/*.db
+
+# Keep exports/ (CSVs) - these are the actual portfolio-visible results

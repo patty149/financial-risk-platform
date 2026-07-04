@@ -1,0 +1,10 @@
+test_size,model_mae,baseline_mae,model_rmse,baseline_rmse,mae_improvement_pct,beats_baseline,top_feature,ticker,asset_name
+373,0.010137,0.01076,0.014911,0.015885,5.79,True,rolling_std_10d,AAPL,Apple
+387,0.002321,0.002678,0.003252,0.003586,13.34,True,rolling_std_20d,EURUSD=X,EUR-USD
+373,0.007421,0.008653,0.011223,0.012363,14.24,True,return_lag1,GLD,Gold ETF
+373,0.007755,0.009009,0.01078,0.012048,13.92,True,rolling_std_10d,JPM,JPMorgan
+373,0.00884,0.010236,0.013064,0.014834,13.65,True,rolling_std_10d,MSFT,Microsoft
+373,0.005298,0.00597,0.009214,0.009544,11.26,True,rolling_std_5d,SPY,S&P500 ETF
+373,0.016893,0.021067,0.023858,0.029439,19.82,True,rolling_std_20d,TSLA,Tesla
+387,0.00193,0.002334,0.00285,0.003193,17.32,True,rolling_std_10d,USDINR=X,USD-INR
+373,0.011954,0.013544,0.017339,0.019039,11.74,True,rolling_std_20d,USO,Oil ETF
